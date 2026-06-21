@@ -1,0 +1,50 @@
+========================================
+Push the code to GitHub — copy & paste
+Repo: git@github.com:IreneYIN7/AtomicHabits.git
+========================================
+
+[ Option A: Command line (recommended, fastest) ]
+
+1. Open Terminal and go into this folder. Make sure these files are
+   in the same folder: index.html / README.md / PRD.md / GITHUB_SETUP.txt
+   Then cd into it, for example:
+   cd ~/workspace/AtomicHabits
+
+2. Run the following in order:
+
+   git init
+   git add .
+   git commit -m "Add Atomic Habit MVP prototype and PRD"
+   git branch -M main
+   git remote add origin git@github.com:IreneYIN7/AtomicHabits.git
+   git push -u origin main
+
+   (If it says remote origin already exists, replace the "add" line with:
+    git remote set-url origin git@github.com:IreneYIN7/AtomicHabits.git )
+
+   If push fails with a permission error, your SSH key isn't set up.
+   Switch to HTTPS instead:
+   git remote set-url origin https://github.com/IreneYIN7/AtomicHabits.git
+   then: git push -u origin main  (it will ask you to log in / enter a
+   Personal Access Token)
+
+
+[ Option B: Upload via the website (no command line) ]
+
+1. Open https://github.com/IreneYIN7/AtomicHabits
+2. Click "Add file" -> "Upload files"
+3. Drag in index.html, README.md, PRD.md
+4. Type a commit message at the bottom, click "Commit changes"
+
+
+========================================
+Publish a live link (GitHub Pages)
+========================================
+
+1. Go to the repo -> Settings -> Pages (left sidebar)
+2. Under "Build and deployment" -> Source, choose "Deploy from a branch"
+3. Set Branch to main, folder to / (root), click Save
+4. Wait 1-2 minutes, refresh, and the URL appears:
+   https://ireneyin7.github.io/AtomicHabits/
+
+After that, anyone who opens this link can use your prototype right in the browser.
